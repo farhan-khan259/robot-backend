@@ -1,6 +1,4 @@
 # Local configuration and secrets
-.env
-.env.*
 !.env.example
 
 # Dependencies and runtime data
@@ -13,3 +11,4 @@ uploads/*
 coverage/
 test-results/
 .DS_Store
+config.bat
